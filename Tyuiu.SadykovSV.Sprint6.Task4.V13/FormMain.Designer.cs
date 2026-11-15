@@ -1,0 +1,235 @@
+﻿namespace Tyuiu.SadykovSV.Sprint6.Task4.V13
+{
+    partial class FormMain
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.panelTop_SSV = new System.Windows.Forms.Panel();
+            this.buttonHelp_SSV = new System.Windows.Forms.Button();
+            this.buttonSave_SSV = new System.Windows.Forms.Button();
+            this.buttonDone_SSV = new System.Windows.Forms.Button();
+            this.groupBoxInput_SSV = new System.Windows.Forms.GroupBox();
+            this.textBoxStopStep_SSV = new System.Windows.Forms.TextBox();
+            this.labelStopStep_SSV = new System.Windows.Forms.Label();
+            this.textBoxStartStep_SSV = new System.Windows.Forms.TextBox();
+            this.labelStartStep_SSV = new System.Windows.Forms.Label();
+            this.groupBoxCondition_SSV = new System.Windows.Forms.GroupBox();
+            this.labelConditionText_SSV = new System.Windows.Forms.Label();
+            this.panelLeft_SSV = new System.Windows.Forms.Panel();
+            this.groupBoxOutput_SSV = new System.Windows.Forms.GroupBox();
+            this.textBoxResult_SSV = new System.Windows.Forms.TextBox();
+            this.splitterCenter_SSV = new System.Windows.Forms.Splitter();
+            this.panelCenter_SSV = new System.Windows.Forms.Panel();
+            this.groupBoxChart_SSV = new System.Windows.Forms.GroupBox();
+            this.chartFunction_SSV = new System.Windows.Forms.PictureBox();
+            this.panelTop_SSV.SuspendLayout();
+            this.groupBoxInput_SSV.SuspendLayout();
+            this.groupBoxCondition_SSV.SuspendLayout();
+            this.panelLeft_SSV.SuspendLayout();
+            this.groupBoxOutput_SSV.SuspendLayout();
+            this.panelCenter_SSV.SuspendLayout();
+            this.groupBoxChart_SSV.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.chartFunction_SSV)).BeginInit();
+            this.SuspendLayout();
+            this.panelTop_SSV.Controls.Add(this.buttonHelp_SSV);
+            this.panelTop_SSV.Controls.Add(this.buttonSave_SSV);
+            this.panelTop_SSV.Controls.Add(this.buttonDone_SSV);
+            this.panelTop_SSV.Controls.Add(this.groupBoxInput_SSV);
+            this.panelTop_SSV.Controls.Add(this.groupBoxCondition_SSV);
+            this.panelTop_SSV.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelTop_SSV.Location = new System.Drawing.Point(0, 0);
+            this.panelTop_SSV.Name = "panelTop_SSV";
+            this.panelTop_SSV.Padding = new System.Windows.Forms.Padding(5);
+            this.panelTop_SSV.Size = new System.Drawing.Size(784, 95);
+            this.panelTop_SSV.TabIndex = 0;
+            this.groupBoxCondition_SSV.Controls.Add(this.labelConditionText_SSV);
+            this.groupBoxCondition_SSV.Location = new System.Drawing.Point(8, 5);
+            this.groupBoxCondition_SSV.Name = "groupBoxCondition_SSV";
+            this.groupBoxCondition_SSV.Size = new System.Drawing.Size(330, 82);
+            this.groupBoxCondition_SSV.TabIndex = 0;
+            this.groupBoxCondition_SSV.TabStop = false;
+            this.groupBoxCondition_SSV.Text = "Условие:";
+            this.labelConditionText_SSV.AutoSize = false;
+            this.labelConditionText_SSV.Location = new System.Drawing.Point(8, 18);
+            this.labelConditionText_SSV.Name = "labelConditionText_SSV";
+            this.labelConditionText_SSV.Size = new System.Drawing.Size(314, 58);
+            this.labelConditionText_SSV.TabIndex = 0;
+            this.labelConditionText_SSV.Text = "Протабулировать функцию F(x) = 3x + 2 - (2x - x)/(cos(x) + 1) на диапазоне [-5; 5] с шагом 1. Результат вывести в TextBox, построить график и сохранить в OutPutFileTask4V13.txt.";
+            this.groupBoxInput_SSV.Controls.Add(this.textBoxStopStep_SSV);
+            this.groupBoxInput_SSV.Controls.Add(this.labelStopStep_SSV);
+            this.groupBoxInput_SSV.Controls.Add(this.textBoxStartStep_SSV);
+            this.groupBoxInput_SSV.Controls.Add(this.labelStartStep_SSV);
+            this.groupBoxInput_SSV.Location = new System.Drawing.Point(344, 5);
+            this.groupBoxInput_SSV.Name = "groupBoxInput_SSV";
+            this.groupBoxInput_SSV.Size = new System.Drawing.Size(215, 82);
+            this.groupBoxInput_SSV.TabIndex = 1;
+            this.groupBoxInput_SSV.TabStop = false;
+            this.groupBoxInput_SSV.Text = "Ввод данных:";
+            this.labelStartStep_SSV.AutoSize = true;
+            this.labelStartStep_SSV.Location = new System.Drawing.Point(10, 22);
+            this.labelStartStep_SSV.Name = "labelStartStep_SSV";
+            this.labelStartStep_SSV.Size = new System.Drawing.Size(70, 15);
+            this.labelStartStep_SSV.TabIndex = 0;
+            this.labelStartStep_SSV.Text = "Старт шага:";
+            this.textBoxStartStep_SSV.Location = new System.Drawing.Point(12, 42);
+            this.textBoxStartStep_SSV.Name = "textBoxStartStep_SSV";
+            this.textBoxStartStep_SSV.Size = new System.Drawing.Size(85, 23);
+            this.textBoxStartStep_SSV.TabIndex = 1;
+            this.textBoxStartStep_SSV.Text = "-5";
+            this.textBoxStartStep_SSV.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBoxSteps_SSV_KeyPress);
+            this.labelStopStep_SSV.AutoSize = true;
+            this.labelStopStep_SSV.Location = new System.Drawing.Point(112, 22);
+            this.labelStopStep_SSV.Name = "labelStopStep_SSV";
+            this.labelStopStep_SSV.Size = new System.Drawing.Size(74, 15);
+            this.labelStopStep_SSV.TabIndex = 2;
+            this.labelStopStep_SSV.Text = "Конец шага:";
+            this.textBoxStopStep_SSV.Location = new System.Drawing.Point(115, 42);
+            this.textBoxStopStep_SSV.Name = "textBoxStopStep_SSV";
+            this.textBoxStopStep_SSV.Size = new System.Drawing.Size(85, 23);
+            this.textBoxStopStep_SSV.TabIndex = 3;
+            this.textBoxStopStep_SSV.Text = "5";
+            this.textBoxStopStep_SSV.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBoxSteps_SSV_KeyPress);
+            this.buttonDone_SSV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.buttonDone_SSV.BackColor = System.Drawing.Color.Green;
+            this.buttonDone_SSV.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonDone_SSV.Location = new System.Drawing.Point(565, 20);
+            this.buttonDone_SSV.Name = "buttonDone_SSV";
+            this.buttonDone_SSV.Size = new System.Drawing.Size(70, 50);
+            this.buttonDone_SSV.TabIndex = 2;
+            this.buttonDone_SSV.Text = "Выполнить";
+            this.buttonDone_SSV.UseVisualStyleBackColor = false;
+            this.buttonDone_SSV.Click += new System.EventHandler(this.buttonDone_SSV_Click);
+            this.buttonSave_SSV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.buttonSave_SSV.BackColor = System.Drawing.Color.DeepSkyBlue;
+            this.buttonSave_SSV.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonSave_SSV.Location = new System.Drawing.Point(640, 20);
+            this.buttonSave_SSV.Name = "buttonSave_SSV";
+            this.buttonSave_SSV.Size = new System.Drawing.Size(70, 50);
+            this.buttonSave_SSV.TabIndex = 3;
+            this.buttonSave_SSV.Text = "Сохранить";
+            this.buttonSave_SSV.UseVisualStyleBackColor = false;
+            this.buttonSave_SSV.Click += new System.EventHandler(this.buttonSave_SSV_Click);
+            this.buttonHelp_SSV.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.buttonHelp_SSV.BackColor = System.Drawing.Color.LightSkyBlue;
+            this.buttonHelp_SSV.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.buttonHelp_SSV.Location = new System.Drawing.Point(715, 20);
+            this.buttonHelp_SSV.Name = "buttonHelp_SSV";
+            this.buttonHelp_SSV.Size = new System.Drawing.Size(60, 50);
+            this.buttonHelp_SSV.TabIndex = 4;
+            this.buttonHelp_SSV.Text = "Справка";
+            this.buttonHelp_SSV.UseVisualStyleBackColor = false;
+            this.buttonHelp_SSV.Click += new System.EventHandler(this.buttonHelp_SSV_Click);
+            this.panelLeft_SSV.Controls.Add(this.groupBoxOutput_SSV);
+            this.panelLeft_SSV.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panelLeft_SSV.Location = new System.Drawing.Point(0, 95);
+            this.panelLeft_SSV.Name = "panelLeft_SSV";
+            this.panelLeft_SSV.Padding = new System.Windows.Forms.Padding(5);
+            this.panelLeft_SSV.Size = new System.Drawing.Size(175, 346);
+            this.panelLeft_SSV.TabIndex = 1;
+            this.groupBoxOutput_SSV.Controls.Add(this.textBoxResult_SSV);
+            this.groupBoxOutput_SSV.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBoxOutput_SSV.Location = new System.Drawing.Point(5, 5);
+            this.groupBoxOutput_SSV.Name = "groupBoxOutput_SSV";
+            this.groupBoxOutput_SSV.Padding = new System.Windows.Forms.Padding(5);
+            this.groupBoxOutput_SSV.Size = new System.Drawing.Size(165, 336);
+            this.groupBoxOutput_SSV.TabIndex = 0;
+            this.groupBoxOutput_SSV.TabStop = false;
+            this.groupBoxOutput_SSV.Text = "Вывод данных:";
+            this.textBoxResult_SSV.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.textBoxResult_SSV.Font = new System.Drawing.Font("Consolas", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.textBoxResult_SSV.Location = new System.Drawing.Point(5, 22);
+            this.textBoxResult_SSV.Multiline = true;
+            this.textBoxResult_SSV.Name = "textBoxResult_SSV";
+            this.textBoxResult_SSV.ReadOnly = true;
+            this.textBoxResult_SSV.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.textBoxResult_SSV.Size = new System.Drawing.Size(155, 309);
+            this.textBoxResult_SSV.TabIndex = 0;
+            this.splitterCenter_SSV.Location = new System.Drawing.Point(175, 95);
+            this.splitterCenter_SSV.Name = "splitterCenter_SSV";
+            this.splitterCenter_SSV.Size = new System.Drawing.Size(4, 346);
+            this.splitterCenter_SSV.TabIndex = 2;
+            this.splitterCenter_SSV.TabStop = false;
+            this.panelCenter_SSV.Controls.Add(this.groupBoxChart_SSV);
+            this.panelCenter_SSV.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelCenter_SSV.Location = new System.Drawing.Point(179, 95);
+            this.panelCenter_SSV.Name = "panelCenter_SSV";
+            this.panelCenter_SSV.Padding = new System.Windows.Forms.Padding(5);
+            this.panelCenter_SSV.Size = new System.Drawing.Size(605, 346);
+            this.panelCenter_SSV.TabIndex = 3;
+            this.groupBoxChart_SSV.Controls.Add(this.chartFunction_SSV);
+            this.groupBoxChart_SSV.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.groupBoxChart_SSV.Location = new System.Drawing.Point(5, 5);
+            this.groupBoxChart_SSV.Name = "groupBoxChart_SSV";
+            this.groupBoxChart_SSV.Padding = new System.Windows.Forms.Padding(5);
+            this.groupBoxChart_SSV.Size = new System.Drawing.Size(595, 336);
+            this.groupBoxChart_SSV.TabIndex = 0;
+            this.groupBoxChart_SSV.TabStop = false;
+            this.groupBoxChart_SSV.Text = "График:";
+            this.chartFunction_SSV.BackColor = System.Drawing.Color.White;
+            this.chartFunction_SSV.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.chartFunction_SSV.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.chartFunction_SSV.Location = new System.Drawing.Point(5, 22);
+            this.chartFunction_SSV.Name = "chartFunction_SSV";
+            this.chartFunction_SSV.Size = new System.Drawing.Size(585, 309);
+            this.chartFunction_SSV.TabIndex = 0;
+            this.chartFunction_SSV.TabStop = false;
+            this.chartFunction_SSV.Paint += new System.Windows.Forms.PaintEventHandler(this.chartFunction_SSV_Paint);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(784, 441);
+            this.Controls.Add(this.panelCenter_SSV);
+            this.Controls.Add(this.splitterCenter_SSV);
+            this.Controls.Add(this.panelLeft_SSV);
+            this.Controls.Add(this.panelTop_SSV);
+            this.MinimumSize = new System.Drawing.Size(800, 480);
+            this.Name = "FormMain";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Спринт 6 | Таск 4 | Вариант 13 | Садыков С. В.";
+            this.panelTop_SSV.ResumeLayout(false);
+            this.groupBoxInput_SSV.ResumeLayout(false);
+            this.groupBoxInput_SSV.PerformLayout();
+            this.groupBoxCondition_SSV.ResumeLayout(false);
+            this.panelLeft_SSV.ResumeLayout(false);
+            this.groupBoxOutput_SSV.ResumeLayout(false);
+            this.groupBoxOutput_SSV.PerformLayout();
+            this.panelCenter_SSV.ResumeLayout(false);
+            this.groupBoxChart_SSV.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.chartFunction_SSV)).EndInit();
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel panelTop_SSV;
+        private System.Windows.Forms.GroupBox groupBoxCondition_SSV;
+        private System.Windows.Forms.Label labelConditionText_SSV;
+        private System.Windows.Forms.GroupBox groupBoxInput_SSV;
+        private System.Windows.Forms.TextBox textBoxStopStep_SSV;
+        private System.Windows.Forms.Label labelStopStep_SSV;
+        private System.Windows.Forms.TextBox textBoxStartStep_SSV;
+        private System.Windows.Forms.Label labelStartStep_SSV;
+        private System.Windows.Forms.Button buttonDone_SSV;
+        private System.Windows.Forms.Button buttonSave_SSV;
+        private System.Windows.Forms.Button buttonHelp_SSV;
+        private System.Windows.Forms.Panel panelLeft_SSV;
+        private System.Windows.Forms.GroupBox groupBoxOutput_SSV;
+        private System.Windows.Forms.TextBox textBoxResult_SSV;
+        private System.Windows.Forms.Splitter splitterCenter_SSV;
+        private System.Windows.Forms.Panel panelCenter_SSV;
+        private System.Windows.Forms.GroupBox groupBoxChart_SSV;
+        private System.Windows.Forms.PictureBox chartFunction_SSV;
+    }
+}
